@@ -1,0 +1,15 @@
+/.venv/
+/outputs/
+/model/*.pkl
+/data/crop_data.csv
+/__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Temporary wheel/download folder (do not push)
+/tmp_pip/
+
+# Interview-only document (do not push)
+/CODE_INTERVIEW_GUIDE.md
+
